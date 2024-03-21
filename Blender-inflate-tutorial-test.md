@@ -2,7 +2,7 @@
 https://www.youtube.com/watch?v=R5aUkq8kVDg
 
 ## Notes
-It's for blender 2.8, I want to see what has changed in this tutorial for blender 3.6.  
+It's for blender 2.8, I want to see what has changed in this tutorial for blender 3.6. Additionally, I'd wonder if it can rewrite it for blender 3.6. The last step would be to see if we can get it to also write it with python api calls for each step to actually do it.  
 I used chatgpt to apply punctuation for sanity to the youtube auto-generated transcript. 
 
 ## Cleaned up via chatgpt with punctuation for sanity. 
